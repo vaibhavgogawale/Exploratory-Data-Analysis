@@ -1,17 +1,4 @@
-# Exploratory-Data-Analysis
-NAME : VIJAYA BODHANKAR
-
-Domain : DATA ANALYTICS
-
-Duration : AUGUST 5th, 2024 to  OCTOBER 10th 2024
-
-Company : CODTECH IT SOLUTIONS
-
-ID : CT6WDS1794
-
-Mentor : Neela Santhosh Kumar
-
-Project Overview: Exploratory Data Analysis of diwali sales
+# Project Overview: Exploratory Data Analysis of diwali sales
 
 
 # project overview
